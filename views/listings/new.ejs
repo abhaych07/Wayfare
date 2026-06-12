@@ -1,0 +1,73 @@
+<% layout('/layouts/boilerplate') %>
+
+    <body>
+        <h1>Create New Listing</h1>
+        <br><br>
+        <form method="POST" action="/listings" novalidate class="needs-validation" enctype="multipart/form-data">
+            <div class="row">
+                <div class="col-8 offset-2">
+                    <label for="title" class="form-label"><b>Title</b></label>
+                    <input type="text" placeholder="Title Goes Here!" id="title" class="form-control"
+                        name=listing[title] required>
+                    <div class="valid-feedback">
+                        Looks good!
+                    </div>
+                    <br>
+                    <label for="description" class="form-label"><b>Description</b></label>
+                    <textarea id="description" placeholder="Enter The Description" class="form-control"
+                        name=listing[description] required></textarea>
+                    <div class="valid-feedback">
+                        Good Description!
+                    </div>
+                    <br>
+                    <label for="image" class="form-label"><b>Image</b></label>
+                    <input name=listing[image] type="file" class="form-control" required>
+                    <div class="valid-feedback">
+                        Looks good!
+                    </div>
+
+                    <br>
+
+                    <div class="row">
+                        <div class="col-md-6">
+
+                            <label for="country" class="form-label"><b>Country</b></label>
+                            <textarea id="country" placeholder="Your Country" class="form-control" name=listing[country]
+                                required></textarea>
+                            <div class="valid-feedback">
+                                Looks good!
+                            </div>
+                            <div class="invalid-feedback">
+                                Please choose a country.
+                            </div>
+                        </div>
+                        <br>
+                        <div class="col-md-6">
+                            <label for="price" class="form-label"><b>Price</b></label>
+                            <textarea id="price" placeholder="Enter The Price" class="form-control" name=listing[price]
+                                required></textarea>
+                            <div class="valid-feedback">
+                                Looks good!
+                            </div>
+                            <div class="invalid-feedback">
+                                Enter valid price.
+                            </div>
+                        </div>
+                    </div>
+                    <br>
+                    <label for="location" class="form-label"><b>Location</b></label>
+                    <textarea id="location" placeholder="Enter the Location" class="form-control" name=listing[location]
+                        required></textarea>
+                    <div class="valid-feedback">
+                        Looks good!
+                    </div>
+                    <div class="invalid-feedback">
+                        Please choose a location.
+                    </div>
+                    <br>
+
+                    <button type="submit" class="add-btn">ADD</button>
+                </div>
+            </div>
+        </form>
+    </body>
