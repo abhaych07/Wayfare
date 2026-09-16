@@ -23,8 +23,7 @@ const LocalStrategy=require('passport-local');
 const User=require('./models/user.js');
 
 // const mongoURI = 'mongodb://127.0.0.1:27017/Wayfare';
-const dbURL="mongodb+srv://AbhayMongo:MO6uBGyAHZPYBDNV@cluster0.hxpgdov.mongodb.net/?appName=Cluster0"
-
+const dbURL = process.env.ATLASDB_URL;
 main().then(() => {
     console.log('Database connection established');
 }).catch(err => {
